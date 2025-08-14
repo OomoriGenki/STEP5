@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>サイテックSTEP5</title>
+　　<style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>STEP5テスト</h1>
+
+    <h2>設問1:入力と表示</h2>
+    <input type="text" id="inputText1" placeholder="テキストを入力">
+    <button id="displayButton">表示</button>
+    <div id="displayArea1"></div>
+    <hr>
+
+    <h2>設問2:背景色の変更</h2>
+    <button id="changeColorButton">背景色を変更</button>
+    <hr>
+
+    <h2>設問3:ハイライトの切り替え</h2>
+    <button id="toggleHighlightButton">ハイライト切り替え</button>
+    <div id="displayArea2">表示エリア</div>
+    <hr>
+
+    <h2>設問4,5,6:テーブルの追加と削除</h2>
+    <input type="text" id="inputText2" placeholder="テーブルに追加するテキスト">
+    <button id="addButton">追加</button>
+    <table id="myTable" border="1">
+        <thead>
+            <tr><th>テキスト</th><th>アクション</th></tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+    <hr>
+
+    <script src="event.js"></script>
+</body>
+</html>
