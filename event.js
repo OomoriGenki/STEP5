@@ -63,18 +63,15 @@ document.addEventListener('DOMContentLoaded', () => {
             newRow.remove();
             rowCount--;
             if (rowCount < 3) {
-                //設問4b:3回未満になったら「表示」ボタンを再表示
-                // displayButton.style.display = 'inline-block ';
+                displayButton.style.display = 'inline-block'; // 表示ボタンを再表示
             }
         });
         cell2.appendChild(deleteButton);
 
         rowCount++;
-
-        //設問4b:3回以上の追加後は「表示」ボタンを非表示
-        //if (rowCount >= 3) {
-        //  displayButton.style.display = 'none';
-        //}
+        if (rowCount >= 3) {
+            displayButton.style.display = 'none'; // 3回以上の追加後は「表示」ボタンを非表示
+        }
 
         inputText2.value = '';
     });
